@@ -1,2 +1,2 @@
 # Project Wiki Page
-* [[Document comes here]]
+* [[Content from article comes here]]
