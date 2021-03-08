@@ -1,2 +1,2 @@
-# Project Official Article
+# Project Wiki Page
 * [[Document comes here]]
