@@ -8,3 +8,4 @@ This page contains the full report on the deployment of this project
 
 - [Project setup using Docker](https://github.com/Edwin-programmer/Project5G-ansible-deployment/tree/main/Docker%20deployment/README.md)
 - [Project setup using Kubernetes](https://github.com/Edwin-programmer/Project5G-ansible-deployment/tree/main/Kubernetes%20deployment/README.md)
+- [Project Main Page](https://github.com/Edwin-programmer/Project5G-ansible-deployment)
