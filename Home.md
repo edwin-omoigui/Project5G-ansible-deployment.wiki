@@ -4,7 +4,7 @@ This page contains the full report on the deployment of this project
 +  5G cloud-native orchestration using containers and automation to deploy Cloud Native Functions: OpenAirInterface (OAI), Cloud Radio Access Network (CloudRAN) and 5G Core Network Functions. 
 +  Deployments using Kubernetes and Docker
 
-+ **Authors:
++ Authors:
 . **Edwin Omoigui** 
 . **Kamal Isleem** 
 . **Samuel Hanson Hagan** 
