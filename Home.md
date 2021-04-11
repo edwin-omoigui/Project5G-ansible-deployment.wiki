@@ -3,10 +3,10 @@ This page contains the full report on the deployment of this project
 (c) March 2021
 
 Authors:
- **Kamal Isleem** 
- **Samuel Hanson Hagan** 
- **Edwin Omoigui** 
- **Muhammad Shafayat Oshman**
+ **#. **Kamal Isleem** 
+ **#  **Samuel Hanson Hagan** 
+ **#  **Edwin Omoigui** 
+ **#  **Muhammad Shafayat Oshman**
 
 **Organization:** Carleton University - Advanced Topics in Communications Systems (SYSC5804 - 5G Networks)
 
